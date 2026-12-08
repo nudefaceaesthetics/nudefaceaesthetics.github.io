@@ -1,14 +1,13 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" style="color-scheme:light">
 <head>
 <meta charset="utf-8">
+<meta name="color-scheme" content="light">
 <title>Nudeface Aesthetics</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap">
 <style>
 :root{--bg:#f3e7df;--sf:#fbf5f0;--ink:#3d2622;--mu:#8c6e66;--ln:#e3cfc4;--ac:#85574f;--ac2:#d9b27c;--nd:#ead6cb;--ok:#6f8560;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2a1b18;--sf:#35231f;--ink:#f6e6d6;--mu:#b89a8e;--ln:#4a332d;--ac:#b4786b;--ac2:#e0b983;--nd:#412d28;--ok:#9db08a;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#2a1b18;--sf:#35231f;--ink:#f6e6d6;--mu:#b89a8e;--ln:#4a332d;--ac:#b4786b;--ac2:#e0b983;--nd:#412d28;--ok:#9db08a;color-scheme:dark}
 *{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
 body{margin:0;background:var(--bg);color:var(--ink);font:300 15px/1.6 Jost,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 h1,h2,h3,.sf{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;margin:0;line-height:1.1;letter-spacing:.01em}
@@ -118,7 +117,7 @@ const HIST=[[-17,3,'Hybrid Volume, nieuwe set','Natuurlijke waaier met lichte kr
 const REF=[['Refill 3 weken',17,21],['Laatste refill, 4 weken',17,28]];
 const CL=[['Emma de Vries',14,3420,-6,'Vaste klant'],['Noor Bakker',9,2180,-12,'Vaste klant'],['Lotte Jansen',3,640,-21,'Nieuw'],['Sophie van Dijk',7,1475,-31,'Vaste klant'],['Fleur Smit',11,2890,-9,'Vaste klant'],['Iris Visser',2,360,-40,'Slapend'],['Maud Mulder',5,1020,-18,'Nieuw'],['Julia Peters',16,4110,-4,'Vaste klant']];
 const NZ={'Nieuwe set':[['Eerste 24 uur',['Houd je wimpers droog, dus geen water of stoom','Gebruik geen make-up rond de ogen','Wrijf niet in je ogen']],['Dag 2 tot 7',['Borstel je wimpers dagelijks met een schoon spoolietje','Gebruik alleen olievrije producten','Slaap op je rug of zij']],['Week 2 tot 3',['Plan je refill op tijd','Was je wimpers zachtjes met schuim','Gebruik geen wimperkruller']]],Refill:[['Voor je afspraak',['Kom zonder make-up','Zorg dat minimaal 40% van je extensions nog aanwezig is','Was je wimpers schoon']],['Na je refill',['Houd je wimpers 24 uur droog','Borstel dagelijks','Boek meteen je volgende refill']]]};
-const CO=[{t:'1 by 1 Lash Techniek',pr:350,img:'p1',o:0},{t:'Eyelash Perfectie Masterclass',pr:299,img:'p2',o:0},{t:'Allround Lash Artist Course',pr:650,img:'p3',o:0},{t:'Lash mapping en styling online',id:'map',n:8,p:0,pr:99,o:0},{t:'Retentie en hygiëne online',n:6,p:0,pr:79,o:0},{t:'Klantadvies en consult online',n:5,p:0,pr:59,o:0}];
+const CO=[{t:'1 by 1 Lash Techniek',pr:350,img:'p1',o:0},{t:'Eyelash Perfectie Masterclass',pr:299,img:'p2',o:0},{t:'Allround Lash Artist Course',pr:650,img:'p3',o:0},{t:'Lash mapping en styling online',id:'map',n:8,p:0,pr:99,o:1},{t:'Retentie en hygiëne online',n:6,p:0,pr:79,o:0},{t:'Klantadvies en consult online',n:5,p:0,pr:59,o:0}];
 const AU=[['Herinnering 24 uur voor de afspraak','Per sms en e-mail',1],['Herinnering 2 uur voor de afspraak','Per sms',1],['Nazorg direct na de behandeling','Persoonlijke nazorgpagina',1],['Refill-herinnering 3 dagen vooraf','Per e-mail met boekingslink',1],['Review aanvragen na 7 dagen','Per e-mail',0]];
 const MSG=['Hoi Sophie, morgen om 09:30 verwacht ik je bij Nudeface Aesthetics voor je wimperset. Kom graag zonder make-up. Tot dan!','Hoi Sophie, over 2 uur zie ik je. Tot zo!','Hoi Sophie, je nazorg staat klaar. Bekijk je persoonlijke stappen voor de komende weken.','Hoi Sophie, over 3 dagen is je refill aan de beurt. Na 4 weken is een nieuwe set nodig. Kies direct een moment.','Hoi Sophie, hoe bevalt je resultaat? Deel je ervaring in één minuut.'];
 const LOG=[['Vandaag 08:00','Herinnering 24 uur naar Noor Bakker','Afgeleverd'],['Gisteren 17:10','Nazorg naar Lotte Jansen','Geopend'],['Gisteren 09:00','Refill-herinnering naar Julia Peters','Geboekt'],['2 dagen geleden','Review aanvraag naar Fleur Smit','Beantwoord']];
