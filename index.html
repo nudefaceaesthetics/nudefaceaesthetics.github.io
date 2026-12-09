@@ -104,8 +104,9 @@ nav.bt,.top .logo{display:none}.top{justify-content:flex-end;padding:22px 40px 0
 /* ===== INSTELLINGEN SUPABASE ===== */
 const SUPABASE_URL='https://xtnfwulsipncxsfuotiv.supabase.co';
 const SUPABASE_KEY='sb_publishable_cK5QMTN6bMgp_XSEGR8rjg_oh_PjDCO';
-const BETAAL=false||/betaaltest/.test(location.search);
+const BETAAL=true||/betaaltest/.test(location.search);
 /* ================================== */
+if(BETAAL)addEventListener('DOMContentLoaded',()=>{const e=document.getElementById('betaaltxt');if(e)e.textContent='Je betaalt veilig online met iDEAL of creditcard.'});
 const db=(window.supabase&&!SUPABASE_URL.startsWith('VUL'))?window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY):null;
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
