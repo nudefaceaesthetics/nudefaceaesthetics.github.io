@@ -1,8 +1,8 @@
 // Nieuwjaarsactie: 20% korting op het haargroeiplan en alle online cursussen.
-// Loopt van 1 januari 2027 00:00 t/m 7 januari 2027 23:59 (Nederlandse tijd) en stopt vanzelf.
+// Loopt van 25 december 2026 00:00 t/m 7 januari 2027 23:59 (Nederlandse tijd) en stopt vanzelf.
 // De betaalprijs staat in Supabase (cursus-betaal en plan-betaal), met dezelfde datums.
 (function(){
-const VAN=Date.parse('2027-01-01T00:00:00+01:00'),TOT=Date.parse('2027-01-08T00:00:00+01:00');
+const VAN=Date.parse('2026-12-25T00:00:00+01:00'),TOT=Date.parse('2027-01-08T00:00:00+01:00');
 const aan=()=>{const n=Date.now();return n>=VAN&&n<TOT};
 const af=p=>Math.round(p*80)/100;
 const fmt=(n,en)=>'€'+(Number.isInteger(n)?String(n):en?n.toFixed(2):n.toFixed(2).replace('.',','));
