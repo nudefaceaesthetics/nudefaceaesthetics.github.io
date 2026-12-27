@@ -535,7 +535,7 @@ openCancel();window.addEventListener('hashchange',openCancel);
 async function openPaid(){const m=/^#betaald-([0-9a-f-]{36})$/i.exec(location.hash);if(!m)return;S.role='k';S.v='paid';S.py={code:m[1],state:'laden',n:0};render();if(!db){S.py.state='weg';render();return}
 for(let i=0;i<20;i++){const{data,error}=await db.rpc('boeking_via_code',{code:m[1]});if(S.v!='paid'||!S.py||S.py.code!=m[1])return;
 if(error||!data||!data.length){S.py.state='weg';render();return}const b=data[0];S.py.b=b;S.py.n=i;
-if(b.status=='betaald'||b.status=='bevestigd'||b.status=='afgerond'){S.py.state='ok';render();try{if(sessionStorage.getItem('nf-gemeld')!=m[1]){sessionStorage.setItem('nf-gemeld',m[1]);meld('Nieuwe betaalde boeking',b)}}catch(e){}loadBusy();return}
+if(b.status=='betaald'||b.status=='bevestigd'||b.status=='afgerond'){S.py.state='ok';render();loadBusy();return}
 if(b.status=='geannuleerd'){S.py.state='mislukt';render();return}
 S.py.state='wacht';render();await new Promise(r=>setTimeout(r,2500))}}
 openPaid();window.addEventListener('hashchange',openPaid);
